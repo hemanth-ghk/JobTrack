@@ -61,11 +61,12 @@ Plans were reviewed during development. Implementation and verification were per
 
 ### Dashboard – Initial View
 
-![JobTrack Dashboard 1](docs/screenshots/dashboard_image1.png)
+![JobTrack Dashboard 1](docs/screenshots/dashboard_image1.png.png)
 
 ### Dashboard – Updated Application Statuses
 
-![JobTrack Dashboard 2](docs/screenshots/dashboard_image2.png)
+![JobTrack Dashboard 2](docs/screenshots/dashboard_image2.png.png)
+
 
 ## Author
 
