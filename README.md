@@ -16,9 +16,6 @@ A MERN-based application to manage and track job applications.
 
 ## Application Architecture
 
-
-## Application Architecture
-
 JobTrack uses the MERN stack. The React frontend communicates with the Node.js and Express backend, which stores application details in MongoDB.
 
 ```text
