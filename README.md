@@ -1,4 +1,4 @@
-﻿# JobTrack - Job Application Tracker
+# JobTrack - Job Application Tracker
 
 A MERN-based application to manage and track job applications.
 
@@ -58,6 +58,8 @@ Plans were reviewed during development. Implementation and verification were per
 - Automated tests cover selected backend cases, not the complete CRUD workflow.
 
 ## Screenshots
+
+![JobTrack Dashboard](docs/screenshots/dashboard.png)
 ![JobTrack Dashboard](docs/screenshots/dashboard.png)
 
 ## Author
