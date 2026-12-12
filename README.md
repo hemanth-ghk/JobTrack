@@ -59,8 +59,11 @@ Plans were reviewed during development. Implementation and verification were per
 
 ## Screenshots
 
-![JobTrack Dashboard](docs/screenshots/dashboard.png)
-![JobTrack Dashboard](docs/screenshots/dashboard.png)
+### Dashboard – Initial View
+![JobTrack Dashboard 1](docs/screenshots/dashboard_image1.png)
+
+### Dashboard – Updated Application Statuses
+![JobTrack Dashboard 2](docs/screenshots/dashboard_image2.png)
 
 ## Author
 Hemanth Kumar Garlapati
